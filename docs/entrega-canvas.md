@@ -12,7 +12,7 @@ colchetes pelos links finais.
 - Caio Vitorino
 - Caio Vinicius
 - Daniel Oliveira
-- Maicon Diaz
+- Maicon Santos
 - Matheus Rosa
 
 **Repositório GitHub:** [INSERIR LINK DO REPOSITÓRIO]
