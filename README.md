@@ -4,7 +4,7 @@
 * **Caio Vitorino**
 * **Caio Vinicius**
 * **Daniel Oliveira**
-* **Maicon Santos**
+* **Maicon Diaz**
 * **Matheus Rosa**
 
 ---
