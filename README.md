@@ -1,11 +1,11 @@
 # Projeto 0 — CRUD sobre PostgreSQL gerenciado (Aiven + Terraform)
 
 ### 👥 Integrantes da Equipe
+* **Caio Vitorino**
 * **Caio Vinicius**
 * **Daniel Oliveira**
-* **Kauan Marinho**
 * **Maicon Santos**
-* **Yuri Sales**
+* **Matheus Rosa**
 
 ---
 
